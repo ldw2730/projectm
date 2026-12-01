@@ -22,6 +22,7 @@
 | `docs/ideas/<slug>.md` | 아이디어 하나의 상세 (`_template.md` 형식) | idea-curator, idea-critic |
 | `docs/decisions.md` | 결정 기록 (무엇을, 왜 정했는지) | 메인 |
 | `docs/specs/<slug>.md` | 구현 가능한 수준의 기획 명세 | spec-writer |
+| `docs/design/mockups/` | 컨셉 시안 이미지와 목록(`README.md`). 확정 디자인 아님 | 메인 |
 
 ### 아이디어 상태
 💡 새 아이디어 → 🔍 검토 중 → ✅ 채택 → 📐 명세 완료 → 🚧 구현 중
