@@ -24,6 +24,7 @@
 | `docs/specs/<slug>.md` | 구현 가능한 수준의 기획 명세 | spec-writer |
 | `docs/design/mockups/` | 컨셉 시안 이미지와 목록(`README.md`). 확정 디자인 아님 | 메인 |
 | `docs/design/screen-flow.md` | 화면 목록과 기능 흐름 (결정/제안/미정 구분). 초안 | 메인 |
+| `docs/design/pages/` | **페이지별 세부 디자인.** 사용자가 확정한 화면만 저장하고, 진행 상태는 `README.md` 표에 기록 | 메인 |
 
 ### 아이디어 상태
 💡 새 아이디어 → 🔍 검토 중 → ✅ 채택 → 📐 명세 완료 → 🚧 구현 중
